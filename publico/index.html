@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR" data-lingua="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ButureGit — Todas as suas IAs. Um escritório só.</title>
+<meta name="description" content="Comande o Claude e o Antigravity e veja o Git de cada projeto desenhado na tela. App para Windows e Linux.">
+<meta property="og:title" content="ButureGit — Todas as suas IAs. Um escritório só.">
+<meta property="og:description" content="Comande o Claude e o Antigravity e veja o Git de cada projeto desenhado na tela. App para Windows e Linux.">
+<meta property="og:image" content="./capa-pt.jpg">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="./icone.png">
+  <script type="module" crossorigin src="./assets/principal-DXyoHwoQ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/principal-DOILZG1g.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="#conteudo"><img src="./icone.png" alt="" width="28" height="28"> ButureGit</a>
+  <nav aria-label="Seções da página">
+    <a href="#sala">Sala das IAs</a><a href="#git">Git</a><a href="#trailer">Trailer</a><a href="#download">Download</a><a href="#perguntas">Perguntas</a><a href="https://github.com/pedrobuture-ship-it/ButureGit">Código</a>
+  </nav>
+  <button type="button" id="som" class="botao leve" aria-pressed="false">Ligar som</button>
+  <a class="botao leve" id="idioma" href="en/index.html" lang="en">English</a>
+</header>
+<main id="conteudo">
+  <section class="recepcao">
+    <div class="recepcao-texto">
+      <h1>Todas as suas IAs. Um escritório só.</h1>
+      <p>Comande o Claude e o Antigravity e veja o Git de cada projeto desenhado na tela: branches, commits e diferenças. As IAs rodam pela CLI, com a conta que você já tem, sem gastar nenhum token a mais.</p>
+      <p class="botoes"><a class="botao primario" href="#download">Baixar</a><a class="botao" href="#trailer">Ver o trailer</a><a class="botao" href="https://github.com/pedrobuture-ship-it/ButureGit">Código no GitHub</a></p>
+    </div>
+    <button type="button" class="cutucar" aria-label="Cutucar o Buture, o lêmure do app"><canvas id="buture" width="128" height="128"></canvas><span aria-hidden="true">Buture</span></button>
+  </section>
+
+  <section id="sala">
+    <h2>Cada IA, um lêmure no trabalho</h2>
+    <p>Abra várias sessões ao mesmo tempo, de provedoras diferentes, em projetos diferentes. O app mostra quem está trabalhando e avisa quando uma delas precisa de você.</p>
+    <p class="botoes"><button type="button" class="botao primario" data-ia="Claude">Abrir o Claude</button><button type="button" class="botao primario" data-ia="Antigravity">Abrir o Antigravity</button><button type="button" class="botao" id="esvaziar">Esvaziar a sala</button></p>
+    <ul class="mesas" id="mesas"></ul>
+    <p class="so-leitor" role="status" id="aviso-sala"></p>
+    <p class="nota">O aviso de “esperando você” funciona com o Claude em qualquer sistema e com o Antigravity no Linux. Dá para ver até quatro terminais lado a lado.</p>
+  </section>
+
+  <section id="git">
+    <h2>E o Git? Você vê tudo</h2>
+    <p>Em vez de decorar comando, você olha: as branches se separam e se juntam, cada commit abre o que mudou, e a tarefa vai até o commit que a resolveu.</p>
+    <div class="bilhete-linha">
+      <div class="bilhete" id="bilhete" draggable="true">Corrigir o frete grátis</div>
+      <span class="nota">Arraste o bilhete até o commit que resolveu a tarefa.</span>
+      <button type="button" class="botao" id="ligar">Ligar ao commit aberto</button>
+    </div>
+    <p class="ligada" role="status" id="ligada"></p>
+    <div class="janela git">
+      <ol class="grafo" id="grafo" aria-label="Histórico de commits de um projeto de exemplo"></ol>
+      <div class="detalhe" id="detalhe" aria-live="polite"></div>
+    </div>
+    <p class="nota">Clique em um commit para ver o que mudou.</p>
+  </section>
+
+  <section id="trailer">
+    <h2>Trailer</h2>
+    <p>Trinta segundos, com som.</p>
+    <p class="cartao">O trailer chega em breve.</p>
+  </section>
+
+  <section id="escritorio">
+    <h2>Cada projeto é uma mesa</h2>
+    <p>Todos os seus repositórios em uma tela só. Clique em uma baia.</p>
+    <ul class="baias" id="baias">
+      <li><button type="button" aria-pressed="false" data-baia="0"><img src="./assets/baia-0-Dj8zLzdc.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+      <li><button type="button" aria-pressed="false" data-baia="1"><img src="./assets/baia-1-Bp8ePzat.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+      <li><button type="button" aria-pressed="false" data-baia="2"><img src="./assets/baia-2-DfAeg6y-.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+      <li><button type="button" aria-pressed="false" data-baia="3"><img src="./assets/baia-3-CFvV1aNu.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+      <li><button type="button" aria-pressed="false" data-baia="4"><img src="./assets/baia-4-CZe9zg4x.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+      <li><button type="button" aria-pressed="false" data-baia="5"><img src="./assets/baia-5-B2xpVLKB.webp" alt="" loading="lazy" width="520" height="371"></button></li>
+    </ul>
+    <p class="explicacao" role="status" id="explicacao"></p>
+  </section>
+
+  <section id="limite">
+    <h2>Acabou o limite? Chame outra</h2>
+    <p>Sua conta, suas regras. Se o limite de uma IA acabar, abra outra no mesmo projeto. A tarefa continua lá, com um pedido pronto para entregar. A conversa começa do zero na nova.</p>
+    <div class="palco-limite" id="palco-limite">
+      <img class="dorme" src="./assets/limite-dorme-XBfUYRxf.webp" alt="Buture dormindo na cadeira: limite atingido" loading="lazy">
+      <img class="puxa" src="./assets/limite-puxa-DPuOLx5g.webp" alt="Outro Buture, de verde, chega com uma cadeira" loading="lazy">
+    </div>
+    <p class="botoes"><button type="button" class="botao primario" id="trocar" aria-pressed="false">Chamar outra IA</button></p>
+  </section>
+
+  <section id="resto">
+    <h2>O resto do trabalho, sem sair do app</h2>
+    <div class="cartoes">
+      <article class="cartao"><img src="./assets/commits-M3W2-ld2.webp" alt="" loading="lazy"><h3>Commits e diferenças</h3><p>Gráfico de branches, o que mudou em verde e vermelho, commit dos arquivos que você marcar. O app nunca força um push nem descarta o seu trabalho.</p></article>
+      <article class="cartao"><img src="./assets/tarefas-DjxjAXFU.webp" alt="" loading="lazy"><h3>Tarefas e notas</h3><p>Em Markdown, por projeto, guardadas no seu computador. Com prioridade, prazo, imagens e documentos que você costuma mostrar para a IA.</p></article>
+      <article class="cartao"><img src="./assets/sessoes-BpssXbam.webp" alt="" loading="lazy"><h3>Sessões em um lugar</h3><p>O que está aberto em cada projeto, quem está esperando, e as conversas antigas para retomar.</p></article>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="download-topo">
+      <div><h2>Download</h2><p id="versao"></p></div>
+      <img src="./assets/entrega-DvDbgFf3.webp" alt="Buture entregando uma caixa" loading="lazy">
+    </div>
+    <div class="cartoes">
+      <article class="cartao" data-sistema="windows"><h3>Windows</h3><p>Instalador .exe. Como ele não tem assinatura digital, o Windows avisa que o autor é desconhecido: clique em “Mais informações” e em “Executar assim mesmo”.</p><p class="acao"></p></article>
+      <article class="cartao" data-sistema="deb"><h3>Debian, Ubuntu, Mint</h3><p>Pacote .deb. Instalado e aberto em Debian 13, Ubuntu 22.04 e 24.04 antes de ser publicado.</p><p class="acao"></p></article>
+      <article class="cartao" data-sistema="arch"><h3>Arch e CachyOS</h3><p>Pacote pronto para o pacman.</p><p class="acao"></p></article>
+    </div>
+    <p class="nota">Cada arquivo tem a soma SHA-256 publicada junto.</p>
+  </section>
+
+  <section id="perguntas">
+    <h2>Perguntas</h2>
+    <details><summary>Quais IAs funcionam?</summary><p>Claude Code e Antigravity CLI. Instale a ferramenta e entre na sua conta como sempre: o app só a abre no projeto certo.</p></details>
+    <details><summary>Gasta mais tokens?</summary><p>Não. É o mesmo programa que você abriria no terminal. A exceção é marcar “continuar em segundo plano” no Claude, que acrescenta contexto e gasta um pouco mais; vem desmarcado.</p></details>
+    <details><summary>O código é aberto?</summary><p>O código inteiro está no GitHub, sob a licença PolyForm Noncommercial 1.0.0: você pode ler, usar, modificar e compartilhar para fins não comerciais. Uso comercial não é permitido.</p></details>
+    <details><summary>Para onde vão os meus dados?</summary><p>Tarefas, notas e documentos ficam no seu computador. O app não guarda as suas conversas. O que ele envia para fora é o que você mandar: fetch, pull, push e, no GitHub, as consultas de issues e PRs.</p></details>
+    <details><summary>Ele mexe nos meus repositórios?</summary><p>Só quando você clica. Não faz amend, reset nem descarta mudanças, e o push nunca é forçado.</p></details>
+    <details><summary>Do que preciso?</summary><p>Git, um Windows ou Linux recente e, para as sessões de IA, a CLI que você quiser usar.</p></details>
+  </section>
+</main>
+<footer>
+  <p><a href="https://github.com/pedrobuture-ship-it/ButureGit">Código no GitHub</a> · <a href="https://github.com/pedrobuture-ship-it/ButureGit/blob/main/LICENSE.md">Licença PolyForm Noncommercial 1.0.0.</a></p>
+  <p>ButureGit é um projeto independente. Não é afiliado à Anthropic, ao Google nem à Microsoft. Claude, Antigravity e Windows são marcas de seus donos.</p>
+  <p>Esta página não usa cookies nem rastreadores. Fonte Selawik, sob a SIL Open Font License.</p>
+</footer>
+
+<script type="application/json" id="dados">{"textos":{"pagina.titulo":"ButureGit — Todas as suas IAs. Um escritório só.","pagina.descricao":"Comande o Claude e o Antigravity e veja o Git de cada projeto desenhado na tela. App para Windows e Linux.","menu.sala":"Sala das IAs","menu.git":"Git","menu.trailer":"Trailer","menu.download":"Download","menu.perguntas":"Perguntas","menu.rotulo":"Seções da página","som.ligar":"Ligar som","som.desligar":"Desligar som","idioma.outro":"English","idioma.codigo":"en","topo.pular":"Pular para o conteúdo","hero.titulo":"Todas as suas IAs. Um escritório só.","hero.texto":"Comande o Claude e o Antigravity e veja o Git de cada projeto desenhado na tela: branches, commits e diferenças. As IAs rodam pela CLI, com a conta que você já tem, sem gastar nenhum token a mais.","hero.baixar":"Baixar","hero.trailer":"Ver o trailer","hero.buture":"Cutucar o Buture, o lêmure do app","sala.titulo":"Cada IA, um lêmure no trabalho","sala.texto":"Abra várias sessões ao mesmo tempo, de provedoras diferentes, em projetos diferentes. O app mostra quem está trabalhando e avisa quando uma delas precisa de você.","sala.claude":"Abrir o Claude","sala.antigravity":"Abrir o Antigravity","sala.esvaziar":"Esvaziar a sala","sala.vazia":"Mesa vazia","sala.trabalhando":"Trabalhando","sala.esperando":"Esperando você","sala.responder":"Responder","sala.cheia":"A sala está cheia.","sala.sentou":"{0} sentou e começou a trabalhar.","sala.chamou":"{0} levantou a mão: está esperando você.","sala.nota":"O aviso de “esperando você” funciona com o Claude em qualquer sistema e com o Antigravity no Linux.","sala.lado":"Dá para ver até quatro terminais lado a lado.","git.titulo":"E o Git? Você vê tudo","git.texto":"Em vez de decorar comando, você olha: as branches se separam e se juntam, cada commit abre o que mudou, e a tarefa vai até o commit que a resolveu.","git.abrir":"Clique em um commit para ver o que mudou.","git.grafo":"Histórico de commits de um projeto de exemplo","git.tarefa":"Corrigir o frete grátis","git.arraste":"Arraste o bilhete até o commit que resolveu a tarefa.","git.ligar":"Ligar ao commit aberto","git.ligada":"Tarefa ligada a “{0}” e marcada como feita.","git.desfazer":"Desfazer","git.arquivos":"Arquivos","git.sempush":"sem push","trailer.titulo":"Trailer","trailer.texto":"Trinta segundos, com som.","trailer.rotulo":"Trailer do ButureGit","trailer.breve":"O trailer chega em breve.","escritorio.titulo":"Cada projeto é uma mesa","escritorio.texto":"Todos os seus repositórios em uma tela só. Clique em uma baia.","escritorio.baia":"Baia {0}","escritorio.0":"Mão levantada: a IA deste projeto está esperando você. E os papéis no chão são alterações sem commit.","escritorio.1":"Codando: uma IA está trabalhando. As caixas são commits que ainda não subiram.","escritorio.2":"Um pouco de tudo: IA codando, papéis sem commit, caixas sem push e duas tarefas abertas no quadro.","escritorio.3":"Café na mão: nada rodando, mas há uma caixa esperando o push.","escritorio.4":"Em dia: nada sem commit, nada sem push.","escritorio.5":"Dormindo: o projeto está parado há dois meses.","limite.titulo":"Acabou o limite? Chame outra","limite.texto":"Sua conta, suas regras. Se o limite de uma IA acabar, abra outra no mesmo projeto. A tarefa continua lá, com um pedido pronto para entregar. A conversa começa do zero na nova.","limite.botao":"Chamar outra IA","limite.voltar":"Voltar","limite.dormindo":"Buture dormindo na cadeira: limite atingido","limite.outra":"Outro Buture, de verde, chega com uma cadeira","resto.titulo":"O resto do trabalho, sem sair do app","resto.commit.titulo":"Commits e diferenças","resto.commit.texto":"Gráfico de branches, o que mudou em verde e vermelho, commit dos arquivos que você marcar. O app nunca força um push nem descarta o seu trabalho.","resto.tarefas.titulo":"Tarefas e notas","resto.tarefas.texto":"Em Markdown, por projeto, guardadas no seu computador. Com prioridade, prazo, imagens e documentos que você costuma mostrar para a IA.","resto.sessoes.titulo":"Sessões em um lugar","resto.sessoes.texto":"O que está aberto em cada projeto, quem está esperando, e as conversas antigas para retomar.","download.titulo":"Download","download.texto":"De graça para baixar. Versão {0}.","download.texto.breve":"Os instaladores já existem e saem no lançamento. Versão {0}.","download.seu":"O seu sistema","download.breve":"Em breve","download.baixar":"Baixar","download.windows.titulo":"Windows","download.windows.texto":"Instalador .exe. Como ele não tem assinatura digital, o Windows avisa que o autor é desconhecido: clique em “Mais informações” e em “Executar assim mesmo”.","download.deb.titulo":"Debian, Ubuntu, Mint","download.deb.texto":"Pacote .deb. Instalado e aberto em Debian 13, Ubuntu 22.04 e 24.04 antes de ser publicado.","download.arch.titulo":"Arch e CachyOS","download.arch.texto":"Pacote pronto para o pacman.","download.somas":"Cada arquivo tem a soma SHA-256 publicada junto.","download.entrega":"Buture entregando uma caixa","perguntas.titulo":"Perguntas","perguntas.ias.p":"Quais IAs funcionam?","perguntas.ias.r":"Claude Code e Antigravity CLI. Instale a ferramenta e entre na sua conta como sempre: o app só a abre no projeto certo.","perguntas.custo.p":"Gasta mais tokens?","perguntas.custo.r":"Não. É o mesmo programa que você abriria no terminal. A exceção é marcar “continuar em segundo plano” no Claude, que acrescenta contexto e gasta um pouco mais; vem desmarcado.","perguntas.dados.p":"Para onde vão os meus dados?","perguntas.dados.r":"Tarefas, notas e documentos ficam no seu computador. O app não guarda as suas conversas. O que ele envia para fora é o que você mandar: fetch, pull, push e, no GitHub, as consultas de issues e PRs.","perguntas.git.p":"Ele mexe nos meus repositórios?","perguntas.git.r":"Só quando você clica. Não faz amend, reset nem descarta mudanças, e o push nunca é forçado.","perguntas.requisitos.p":"Do que preciso?","perguntas.requisitos.r":"Git, um Windows ou Linux recente e, para as sessões de IA, a CLI que você quiser usar.","rodape.independente":"ButureGit é um projeto independente. Não é afiliado à Anthropic, ao Google nem à Microsoft. Claude, Antigravity e Windows são marcas de seus donos.","rodape.privacidade":"Esta página não usa cookies nem rastreadores.","rodape.fonte":"Fonte Selawik, sob a SIL Open Font License.","menu.codigo":"Código","hero.codigo":"Código no GitHub","perguntas.codigo.p":"O código é aberto?","perguntas.codigo.r":"O código inteiro está no GitHub, sob a licença PolyForm Noncommercial 1.0.0: você pode ler, usar, modificar e compartilhar para fins não comerciais. Uso comercial não é permitido.","rodape.codigo":"Código no GitHub","rodape.licenca":"Licença PolyForm Noncommercial 1.0.0."},"config":{"disponivel":false,"versao":"0.11.0","repositorio":"https://github.com/pedrobuture-ship-it/ButureGit"}}</script>
+</body>
+</html>

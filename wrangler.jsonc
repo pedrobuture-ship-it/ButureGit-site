@@ -1,0 +1,6 @@
+{
+  // Só arquivos estáticos: a Cloudflare serve a pasta publico/.
+  "name": "buturegit-site",
+  "compatibility_date": "2026-12-26",
+  "assets": { "directory": "./publico" }
+}
